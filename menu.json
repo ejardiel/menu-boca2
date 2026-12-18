@@ -2,7 +2,7 @@
   "hamburguesas": [
     {
       "nombre": "Hamburguesa Natural",
-      "precio": 750,
+      "precio": 7800,
       "ingredientes": "Carne de res smash, Ketchup, Mostaza",
       "icono": "hamburguesa"
     },
