@@ -2,14 +2,14 @@
   "hamburguesas": [
     {
       "nombre": "Hamburguesa Natural",
-      "precio": 7800,
+      "precio": 750,
       "ingredientes": "Carne de res smash, Ketchup, Mostaza",
       "icono": "hamburguesa"
     },
     {
       "nombre": "Hamburguesa Clásica",
       "precio": 1100,
-      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla, Salsa burguer de la casa",
+      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla,Pepino encurtido, Salsa burguer de la casa",
       "icono": "hamburguesa"
     },
     {
@@ -27,7 +27,7 @@
     {
       "nombre": "Hamburguesa Cubana",
       "precio": 1500,
-      "ingredientes": "Carne de res smash, Queso, Jamón, Cerdo Asado, Salsa de ajo y naranja agria",
+      "ingredientes": "Carne de res smash, Queso, Cerdo Asado, mojito de la casa",
       "icono": "hamburguesa",
       "anchoCompleto": true
     }
