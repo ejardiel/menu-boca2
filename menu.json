@@ -1,0 +1,55 @@
+{
+  "hamburguesas": [
+    {
+      "nombre": "Hamburguesa Natural",
+      "precio": 750,
+      "ingredientes": "Carne de res smash, Ketchup, Mostaza",
+      "icono": "hamburguesa"
+    },
+    {
+      "nombre": "Hamburguesa Clásica",
+      "precio": 1100,
+      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla, Salsa burguer de la casa",
+      "icono": "hamburguesa"
+    },
+    {
+      "nombre": "Hamburguesa BBQ",
+      "precio": 1100,
+      "ingredientes": "Carne de res smash, Queso, Cebolla Caramelizada, Salsa BBQ",
+      "icono": "hamburguesa"
+    },
+    {
+      "nombre": "La Brutal",
+      "precio": 1800,
+      "ingredientes": "Doble carne de res smash, Doble queso, Tomate, Cebolla caramelizada, Salsa burguer de la casa",
+      "icono": "hamburguesa"
+    },
+    {
+      "nombre": "Hamburguesa Cubana",
+      "precio": 1500,
+      "ingredientes": "Carne de res smash, Queso, Jamón, Cerdo Asado, Salsa de ajo y naranja agria",
+      "icono": "hamburguesa",
+      "anchoCompleto": true
+    }
+  ],
+  "panes": [
+    {
+      "nombre": "Pan con Lechón",
+      "precio": 1000,
+      "ingredientes": "Carne de cerdo asada, vegetales, mojito de la casa",
+      "icono": "lechon"
+    }
+  ],
+  "bebidas": [
+    {
+      "nombre": "Refresco",
+      "precio": 600,
+      "icono": "bebida"
+    },
+    {
+      "nombre": "Malta",
+      "precio": 700,
+      "icono": "bebida"
+    }
+  ]
+}
