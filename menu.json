@@ -1,3 +1,4 @@
+
 {
   "hamburguesas": [
     {
@@ -9,16 +10,15 @@
     {
       "nombre": "Hamburguesa Clásica",
       "precio": 1100,
-      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla,Pepino encurtido, Ketchup, Mostaza",
+      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla, Pepino encurtido, Ketchup, Mostaza",
       "icono": "hamburguesa"
     },
-    
     {
       "nombre": "La Brutal",
       "precio": 1800,
       "ingredientes": "Doble carne de res smash, Doble queso, Tomate, Cebolla caramelizada, Ketchup, Mostaza",
       "icono": "hamburguesa"
-    },
+    }
   ],
   "panes": [
     {
