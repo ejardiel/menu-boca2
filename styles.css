@@ -1,3 +1,4 @@
+
 :root {
   --dark: #171717;
   --gold: #e4a51d;
@@ -31,9 +32,7 @@ body {
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(
-    145deg, #101010, #292723
-  );
+  background: linear-gradient(145deg, #101010, #292723);
   color: white;
   text-align: center;
   padding: 28px 18px 30px;
@@ -58,9 +57,7 @@ body {
   height: 160px;
   object-fit: contain;
   margin: 0 auto 14px;
-  filter: drop-shadow(
-    0 5px 12px rgba(0,0,0,.25)
-  );
+  filter: drop-shadow(0 5px 12px rgba(0,0,0,.25));
 }
 
 .eyebrow {
@@ -219,21 +216,10 @@ main {
   animation: rise .45s ease both;
 }
 
-.product:nth-child(2) {
-  animation-delay: .06s;
-}
-
-.product:nth-child(3) {
-  animation-delay: .12s;
-}
-
-.product:nth-child(4) {
-  animation-delay: .18s;
-}
-
-.product:nth-child(5) {
-  animation-delay: .24s;
-}
+.product:nth-child(2) { animation-delay: .06s; }
+.product:nth-child(3) { animation-delay: .12s; }
+.product:nth-child(4) { animation-delay: .18s; }
+.product:nth-child(5) { animation-delay: .24s; }
 
 .product[open] {
   border-color: #e6c47d;
@@ -275,7 +261,7 @@ main {
   letter-spacing: .2px;
 }
 
-/* PRECIO: pildora de contorno */
+/* PRECIO */
 
 .price {
   grid-column: 1;
@@ -299,9 +285,121 @@ main {
   color: var(--dark);
 }
 
-/* =================================
-   PANES DE HAMBURGUESA
-================================= */
+/* HAMBURGUESA ANIMADA */
+
+.burger {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  position: relative;
+  display: block;
+  flex: 0 0 37px;
+  width: 37px;
+  height: 35px;
+  margin-left: 2px;
+}
+
+.burger span {
+  position: absolute;
+  left: 2px;
+  width: 33px;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+}
+
+.burger-top {
+  top: 5px;
+  height: 12px;
+  border-radius: 19px 19px 3px 3px;
+  background: #e9a33d;
+  border: 1px solid #c7852e;
+}
+
+.burger-top::after {
+  content: "·  ·  ·";
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #fff1c5;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.burger-fill {
+  top: 18px;
+  height: 6px;
+  border-radius: 4px;
+  background: #639b49;
+  border-bottom: 3px solid #87462a;
+}
+
+.burger-bottom {
+  top: 25px;
+  height: 7px;
+  border-radius: 2px 2px 12px 12px;
+  background: #e9a33d;
+  border: 1px solid #c7852e;
+}
+
+.product[open] .burger-top {
+  transform: translateY(-6px) rotate(-8deg);
+}
+
+.product[open] .burger-fill {
+  transform: translateY(1px);
+}
+
+.product[open] .burger-bottom {
+  transform: translateY(5px);
+}
+
+/* PAN ANIMADO */
+
+.bread .burger-top {
+  height: 13px;
+  border-radius: 17px 17px 3px 3px;
+  background: #d9a45b;
+  border: 1px solid #b57a35;
+  transform-origin: 3px 100%;
+}
+
+.bread .burger-top::after {
+  content: "/ / /";
+  top: -1px;
+  line-height: 13px;
+  color: #f6dfaa;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.bread .burger-fill {
+  top: 19px;
+  height: 5px;
+  border-radius: 2px;
+  border-bottom: 0;
+  background: var(--fill);
+}
+
+.bread .burger-bottom {
+  background: #d9a45b;
+  border: 1px solid #b57a35;
+  border-radius: 2px 2px 11px 11px;
+}
+
+.bread.tortilla { --fill: #f0c63c; }
+.bread.lechon { --fill: #9a5a33; }
+
+.product[open] .bread .burger-top {
+  transform: translateY(-2px) rotate(-18deg);
+}
+
+.product[open] .bread .burger-fill,
+.product[open] .bread .burger-bottom {
+  transform: none;
+}
+
+/* PANES DE HAMBURGUESA */
 
 .bread.burger-bun {
   --fill: #8b4528;
@@ -321,9 +419,7 @@ main {
   letter-spacing: 2px;
 }
 
-/* =================================
-   PERRO CALIENTE - HOT DOG
-================================= */
+/* PERRO CALIENTE - HOT_DOG */
 
 .hot_dog .burger-top {
   top: 7px;
@@ -352,8 +448,6 @@ main {
   background: #e5ae61;
   border-color: #b97832;
 }
-
-/* ANIMACIÓN HOT DOG */
 
 .product[open] .hot_dog .burger-top {
   transform: translateY(-5px) rotate(-12deg);
@@ -424,7 +518,7 @@ main {
   flex-shrink: 0;
 }
 
-/* BEBIDAS (tarjetas fijas, sin desplegar) */
+/* BEBIDAS */
 
 .drink-row {
   display: grid;
@@ -538,6 +632,8 @@ footer {
   }
 }
 
+/* INTERACCIONES */
+
 @media (hover: hover) {
   .product:hover {
     transform: translateY(-2px);
@@ -550,6 +646,8 @@ footer {
     color: #fff;
   }
 }
+
+/* PANTALLAS GRANDES */
 
 @media (min-width: 700px) {
   .grid {
@@ -569,6 +667,8 @@ footer {
   }
 }
 
+/* PANTALLAS PEQUEÑAS */
+
 @media (max-width: 380px) {
   .product-name h3 {
     font-size: 17px;
@@ -585,6 +685,8 @@ footer {
     flex-basis: 33px;
   }
 }
+
+/* ACCESIBILIDAD */
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
