@@ -299,120 +299,72 @@ main {
   color: var(--dark);
 }
 
-/* HAMBURGUESA ANIMADA */
+/* =================================
+   PANES DE HAMBURGUESA
+================================= */
 
-.burger {
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  position: relative;
-  display: block;
-  flex: 0 0 37px;
-  width: 37px;
-  height: 35px;
-  margin-left: 2px;
+.bread.burger-bun {
+  --fill: #8b4528;
 }
 
-.burger span {
-  position: absolute;
-  left: 2px;
-  width: 33px;
-  transition: transform .35s cubic-bezier(
-    .2, .8, .2, 1
-  );
+.bread.burger-bun .burger-top,
+.bread.burger-bun .burger-bottom {
+  background: #d99b4b;
+  border-color: #b97832;
 }
 
-.burger-top {
-  top: 5px;
-  height: 12px;
-  border-radius: 19px 19px 3px 3px;
-  background: #e9a33d;
-  border: 1px solid #c7852e;
-}
-
-.burger-top::after {
+.bread.burger-bun .burger-top::after {
   content: "·  ·  ·";
-  position: absolute;
   top: -5px;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  color: #fff1c5;
-  font-size: 16px;
-  letter-spacing: 1px;
-}
-
-.burger-fill {
-  top: 18px;
-  height: 6px;
-  border-radius: 4px;
-  background: #639b49;
-  border-bottom: 3px solid #87462a;
-}
-
-.burger-bottom {
-  top: 25px;
-  height: 7px;
-  border-radius: 2px 2px 12px 12px;
-  background: #e9a33d;
-  border: 1px solid #c7852e;
-}
-
-.product[open] .burger-top {
-  transform: translateY(-6px) rotate(-8deg);
-}
-
-.product[open] .burger-fill {
-  transform: translateY(1px);
-}
-
-.product[open] .burger-bottom {
-  transform: translateY(5px);
-}
-
-/* PAN ANIMADO (se abre como un libro) */
-
-.bread .burger-top {
-  height: 13px;
-  border-radius: 17px 17px 3px 3px;
-  background: #d9a45b;
-  border: 1px solid #b57a35;
-  transform-origin: 3px 100%;
-}
-
-.bread .burger-top::after {
-  content: "/ / /";
-  top: -1px;
-  line-height: 13px;
-  color: #f6dfaa;
-  font-size: 11px;
-  font-weight: 500;
+  color: #fff0c5;
+  font-size: 15px;
   letter-spacing: 2px;
 }
 
-.bread .burger-fill {
-  top: 19px;
-  height: 5px;
-  border-radius: 2px;
-  border-bottom: 0;
-  background: var(--fill);
+/* =================================
+   PERRO CALIENTE - HOT DOG
+================================= */
+
+.hot_dog .burger-top {
+  top: 7px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d99b4b;
+  border: 1px solid #b97832;
 }
 
-.bread .burger-bottom {
-  background: #d9a45b;
-  border: 1px solid #b57a35;
-  border-radius: 2px 2px 11px 11px;
+.hot_dog .burger-top::after {
+  content: "";
 }
 
-.bread.tortilla { --fill: #f0c63c; }
-.bread.lechon   { --fill: #9a5a33; }
-
-.product[open] .bread .burger-top {
-  transform: translateY(-2px) rotate(-18deg);
+.hot_dog .burger-fill {
+  top: 16px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a84d2d;
+  border: 1px solid #81351f;
 }
 
-.product[open] .bread .burger-fill,
-.product[open] .bread .burger-bottom {
-  transform: none;
+.hot_dog .burger-bottom {
+  top: 24px;
+  height: 8px;
+  border-radius: 3px 3px 12px 12px;
+  background: #e5ae61;
+  border-color: #b97832;
+}
+
+/* ANIMACIÓN HOT DOG */
+
+.product[open] .hot_dog .burger-top {
+  transform: translateY(-5px) rotate(-12deg);
+}
+
+.product[open] .hot_dog .burger-fill {
+  transform: translateY(2px);
+}
+
+.product[open] .hot_dog .burger-bottom {
+  transform: translateY(5px);
 }
 
 /* INGREDIENTES */
