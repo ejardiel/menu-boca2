@@ -9,35 +9,23 @@
     {
       "nombre": "Hamburguesa Clásica",
       "precio": 1100,
-      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla,Pepino encurtido, Salsa burguer de la casa",
+      "ingredientes": "Carne de res smash, Queso, Tomate, Cebolla,Pepino encurtido, Ketchup, Mostaza",
       "icono": "hamburguesa"
     },
-    {
-      "nombre": "Hamburguesa BBQ",
-      "precio": 1100,
-      "ingredientes": "Carne de res smash, Queso, Cebolla Caramelizada, Salsa BBQ",
-      "icono": "hamburguesa"
-    },
+    
     {
       "nombre": "La Brutal",
       "precio": 1800,
-      "ingredientes": "Doble carne de res smash, Doble queso, Tomate, Cebolla caramelizada, Salsa burguer de la casa",
+      "ingredientes": "Doble carne de res smash, Doble queso, Tomate, Cebolla caramelizada, Ketchup, Mostaza",
       "icono": "hamburguesa"
     },
-    {
-      "nombre": "Hamburguesa Cubana",
-      "precio": 1500,
-      "ingredientes": "Carne de res smash, Queso, Cerdo Asado, mojito de la casa",
-      "icono": "hamburguesa",
-      "anchoCompleto": true
-    }
   ],
   "panes": [
     {
-      "nombre": "Pan con Lechón",
+      "nombre": "Pan con Perro",
       "precio": 1000,
-      "ingredientes": "Carne de cerdo asada, vegetales, mojito de la casa",
-      "icono": "lechon"
+      "ingredientes": "Pan, perro caliente, ketchup, mostaza y mayonesa",
+      "icono": "hot_dog"
     }
   ],
   "bebidas": [
