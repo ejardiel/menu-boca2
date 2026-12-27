@@ -23,7 +23,7 @@
   "panes": [
     {
       "nombre": "Pan con Perro",
-      "precio": 1000,
+      "precio": 500,
       "ingredientes": "Pan, perro caliente, ketchup, mostaza y mayonesa",
       "icono": "hot_dog"
     }
